@@ -27,6 +27,14 @@ class DataFamily:
     FINANCIAL = "FINANCIAL"
     INFRA     = "INFRA"
     BUSINESS  = "BUSINESS"
+    MEDICAL   = "MEDICAL"
+    NETWORK   = "NETWORK"
+    DEVICE    = "DEVICE"
+    LEGAL     = "LEGAL"
+    SOCIAL    = "SOCIAL"
+    EDUCATION = "EDUCATION"
+    AI_ML     = "AI_ML"
+    METADATA  = "METADATA"
 
 
 # ── Scan Result ───────────────────────────────────────────────────────────────
